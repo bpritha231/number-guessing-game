@@ -1,0 +1,48 @@
+body {
+background-color: blanchedalmond;
+    background-image: url()
+
+}
+
+ h1 {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 10px;
+    
+}
+.container{
+    border: solid black 5px;
+    border-radius: 20px;
+width: 500px;
+height: 500px;
+}
+
+
+button {
+    background-color: rgb(234, 120, 164);
+    color: rgb(52, 7, 175);
+    padding: 10px;
+    font-size: 16px;
+    height: 50px;
+    width: 70px;
+    margin-left: 750px;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: rgb(244, 14, 14);
+    color: white;
+}
+#inputbox {
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-left: 700px;
+    margin-top : 10px; ;
+}
+
+p {
+    text-align: center;
+    size: 50px;
+    padding: 10px;
+}
